@@ -7,7 +7,7 @@ Writes a single humorous sick-day excuse line to /output/entry.txt.
 import os
 
 #: The funny sick-day excuse entry line
-ENTRY_LINE = "Calling in sick. My body has unionized: the throat is striking, the sinuses are marching, and my left knee is picketing separately. Negotiations from bed."
+ENTRY_LINE = "Calling in sick. My body has unionized and gone on strike: management's last offer was soup. Negotiations resume tomorrow, from a horizontal position."
 
 #: Output directory (respect MAKEFUN_OUTPUT_DIR if set, otherwise /output)
 OUT_DIR = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
